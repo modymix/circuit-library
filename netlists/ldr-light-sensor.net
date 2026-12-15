@@ -1,0 +1,31 @@
+# مستشعر ضوء بمقاومة ضوئية — LDR light sensor
+# كل سطر هنا هو مصدر الحقيقة: القطع، القيم، والوصلات.
+# التوصيلات تُراجع هنا قبل أي رسم.
+
+PLATE ldr-light-sensor
+TITLE "مستشعر ضوء بمقاومة ضوئية"
+TITLE_EN "LDR light sensor"
+SUBTITLE "الليد يضيء لما الضوء يقع على الـLDR"
+
+# ref  type         value                        chip                        pos    rot
+PART BAT1 battery value="3.7V 2600mAh"          chip="3.7V|BAT1 · 2600mAh" text="3.7 Volt|Battery" pos=0,3
+PART LDR1 ldr     value="GL5528 · 10kΩ نهار / 1MΩ ليل" chip="GL5528|LDR1 · 10kΩ-1MΩ" pos=6,1
+PART R1   resistor value="10kΩ ±5% ¼W"          chip="10KΩ|R1 · ±5% 1/4W" bands="brown,black,orange,gold" pos=7,9 rot=90
+PART Q1   transistor value="BC547 · 45V 100mA · hFE 110–800" chip="BC547|Q1 · NPN 45V" pos=10,9
+PART R2   resistor value="220Ω ±5% ¼W"          chip="220Ω|R2 · ±5% 1/4W" bands="red,red,brown,gold" pos=12,1
+PART LED1 led     value="أحمر 5mm · 2.0V · 20mA"  chip="LED RED|LED1 · 2.0V 20mA" pos=15,5
+
+# net              pins
+NET VCC  BAT1.+ LDR1.2 R2.1  color=red
+NET A    LDR1.1 R1.1 Q1.2    color=green
+NET GND  BAT1.- R1.2 Q1.3    color=black
+NET LEDA R2.2 LED1.A         color=green
+NET LEDK Q1.1 LED1.K         color=green
+
+# حسابات تُطبع في الـchecklist ولا تُرسم على البليت
+CALC "تيار الليد (mA)" "(3.7 - 2.0 - 0.2) / 220 * 1000" "I = (Vs − Vf − Vce) ÷ R2"
+CALC "تيار القاعدة نهارًا (µA)" "(1.85 - 0.7) / 5000 * 1000000" "Ib = (Vdiv − Vbe) ÷ (R1 ∥ LDR)"
+CALC "قدرة R2 (mW)" "((3.7 - 2.0 - 0.2) ** 2) / 220 * 1000" "P = V² ÷ R"
+
+NOTE القيم من الداتا شيت: GL5528 يعطي 10kΩ عند 10 لوكس و1MΩ في الظلام.
+NOTE الليد يضيء في الضوء ويطفئ في الظلام — ده سلوك المستشعر، مش عطل.

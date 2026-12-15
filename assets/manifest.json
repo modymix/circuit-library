@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "grid": 32,
+  "plate": 2048,
+  "min_body": 120,
+  "min_wire": 20,
+  "min_label": 34,
+  "min_clear": 26,
+  "assets": [
+    {
+      "asset": "resistor_carbon",
+      "type": "resistor",
+      "file": "resistor_carbon.png",
+      "width": 470,
+      "height": 180,
+      "body": [
+        85,
+        29,
+        385,
+        151
+      ],
+      "pins": {
+        "1": [
+          6,
+          90
+        ],
+        "2": [
+          464,
+          90
+        ]
+      },
+      "description_ar": "مقاومة كربون 10kΩ ±5% ¼W"
+    },
+    {
+      "asset": "resistor_metalfilm",
+      "type": "resistor",
+      "file": "resistor_metalfilm.png",
+      "width": 470,
+      "height": 180,
+      "body": [
+        85,
+        29,
+        385,
+        151
+      ],
+      "pins": {
+        "1": [
+          6,
+          90
+        ],
+        "2": [
+          464,
+          90
+        ]
+      },
+      "description_ar": "مقاومة ميتال فيلم 470Ω ±1%"
+    },
+    {
+      "asset": "resistor_cement",
+      "type": "resistor",
+      "file": "resistor_cement.png",
+      "width": 470,
+      "height": 180,
+      "body": [
+        85,
+        29,
+        385,
+        151
+      ],
+      "pins": {
+        "1": [
+          6,
+          90
+        ],
+        "2": [
+          464,
+          90
+        ]
+      },
+      "description_ar": "مقاومة أسمنتية 22Ω 5W"
+    },
+    {
+      "asset": "resistor_wirewound",
+      "type": "resistor",
+      "file": "resistor_wirewound.png",
+      "width": 470,
+      "height": 180,
+      "body": [
+        85,
+        29,
+        385,
+        151
+      ],
+      "pins": {
+        "1": [
+          6,
+          90
+        ],
+        "2": [
+          464,
+          90
+        ]
+      },
+      "description_ar": "مقاومة سلكية 10Ω 10W"
+    },
+    {
+      "asset": "ldr",
+      "type": "ldr",
+      "file": "ldr.png",
+      "width": 340,
+      "height": 520,
+      "body": [
+        30,
+        6,
+        310,
+        286
+      ],
+      "pins": {
+        "1": [
+          114,
+          514
+        ],
+        "2": [
+          226,
+          514
+        ]
+      },
+      "description_ar": "مقاومة ضوئية GL5528"
+    },
+    {
+      "asset": "ntc",
+      "type": "ntc",
+      "file": "ntc.png",
+      "width": 300,
+      "height": 400,
+      "body": [
+        33,
+        6,
+        267,
+        240
+      ],
+      "pins": {
+        "1": [
+          107,
+          394
+        ],
+        "2": [
+          192,
+          394
+        ]
+      },
+      "description_ar": "ثيرمستور NTC 10kΩ"
+    },
+    {
+      "asset": "ptc",
+      "type": "ptc",
+      "file": "ptc.png",
+      "width": 300,
+      "height": 400,
+      "body": [
+        33,
+        6,
+        267,
+        240
+      ],
+      "pins": {
+        "1": [
+          107,
+          394
+        ],
+        "2": [
+          192,
+          394
+        ]
+      },
+      "description_ar": "ثيرمستور PTC"
+    },
+    {
+      "asset": "mov",
+      "type": "mov",
+      "file": "mov.png",
+      "width": 300,
+      "height": 400,
+      "body": [
+        33,
+        6,
+        267,
+        240
+      ],
+      "pins": {
+        "1": [
+          107,
+          394
+        ],
+        "2": [
+          192,
+          394
+        ]
+      },
+      "description_ar": "فاريستور MOV 275V"
+    },
+    {
+      "asset": "ceramic",
+      "type": "ceramic",
+      "file": "ceramic.png",
+      "width": 280,
+      "height": 360,
+      "body": [
+        34,
+        6,
+        246,
+        218
+      ],
+      "pins": {
+        "1": [
+          101,
+          354
+        ],
+        "2": [
+          178,
+          354
+        ]
+      },
+      "description_ar": "مكثف سيراميك 104 = 100nF"
+    },
+    {
+      "asset": "trimmer",
+      "type": "trimmer",
+      "file": "trimmer.png",
+      "width": 330,
+      "height": 340,
+      "body": [
+        53,
+        27,
+        277,
+        224
+      ],
+      "pins": {
+        "1": [
+          97,
+          334
+        ],
+        "2": [
+          165,
+          334
+        ],
+        "3": [
+          232,
+          334
+        ]
+      },
+      "description_ar": "مقاومة متغيرة ضبط 10kΩ"
+    },
+    {
+      "asset": "pot",
+      "type": "pot",
+      "file": "pot.png",
+      "width": 430,
+      "height": 440,
+      "body": [
+        61,
+        26,
+        369,
+        335
+      ],
+      "pins": {
+        "1": [
+          122,
+          434
+        ],
+        "2": [
+          215,
+          434
+        ],
+        "3": [
+          307,
+          434
+        ]
+      },
+      "description_ar": "بوتنشيومتر 10kΩ"
+    },
+    {
+      "asset": "battery",
+      "type": "battery",
+      "file": "battery.png",
+      "width": 340,
+      "height": 900,
+      "body": [
+        34,
+        45,
+        306,
+        855
+      ],
+      "pins": {
+        "+": [
+          170,
+          6
+        ],
+        "-": [
+          170,
+          894
+        ]
+      },
+      "description_ar": "بطارية 3.7V 2600mAh"
+    },
+    {
+      "asset": "led",
+      "type": "led",
+      "file": "led.png",
+      "width": 240,
+      "height": 470,
+      "body": [
+        27,
+        4,
+        213,
+        214
+      ],
+      "pins": {
+        "A": [
+          84,
+          464
+        ],
+        "K": [
+          155,
+          464
+        ]
+      },
+      "description_ar": "ليد أحمر 5mm 2.0V"
+    },
+    {
+      "asset": "transistor",
+      "type": "transistor",
+      "file": "transistor.png",
+      "width": 300,
+      "height": 420,
+      "body": [
+        42,
+        10,
+        258,
+        194
+      ],
+      "pins": {
+        "1": [
+          85,
+          414
+        ],
+        "2": [
+          150,
+          414
+        ],
+        "3": [
+          214,
+          414
+        ]
+      },
+      "description_ar": "ترانزستور BC547"
+    },
+    {
+      "asset": "switch",
+      "type": "switch",
+      "file": "switch.png",
+      "width": 420,
+      "height": 300,
+      "body": [
+        88,
+        54,
+        331,
+        234
+      ],
+      "pins": {
+        "1": [
+          6,
+          144
+        ],
+        "2": [
+          414,
+          144
+        ]
+      },
+      "description_ar": "مفتاح تشغيل On/Off"
+    },
+    {
+      "asset": "capacitor",
+      "type": "capacitor",
+      "file": "capacitor.png",
+      "width": 310,
+      "height": 470,
+      "body": [
+        53,
+        61,
+        257,
+        314
+      ],
+      "pins": {
+        "+": [
+          114,
+          464
+        ],
+        "-": [
+          195,
+          464
+        ]
+      },
+      "description_ar": "مكثف إلكتروليتي 1000µF 25V"
+    }
+  ]
+}
